@@ -29,6 +29,7 @@ ignorePatterns:
   - pattern: 'https://www.staralliance.com*'
   - pattern: '^https://www.reddit.com'
   - pattern: '^https://support.supernote.com'
+  - pattern: '^https://www.hourlife.com'
   - pattern: '^\.\./\.\./issues'
 aliveStatusCodes:
   - 200
