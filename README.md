@@ -21,11 +21,9 @@ It prevents me from having to update all repositories when I change something th
 
 ## How to use
 
-In the GitHub Actions using one of the configuration file, I'm using the [wget](https://github.com/fharper/wget) GitHub Action as a step to download the configuration file as follow:
+In the GitHub Actions using one of the configuration files, I'm using `curl` in a step to download the configuration file as follow:
 
 ```yaml
 - name: Download .markdownlint.json
-  uses: suisei-cn/actions-download-file@v1.4.0
-  with:
-    url: "https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json"
+  run: curl -fsSL -o .markdownlint.json https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json
 ```
