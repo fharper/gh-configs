@@ -24,6 +24,7 @@ CFPs
 CLI'
 ClusterIssuer
 combobox
+commitlint
 containerd
 cppcheck
 CPU
@@ -80,6 +81,7 @@ Kustomize
 Kymono
 
 # L
+Linkspector
 livestream
 livestreams
 LLMs
@@ -178,6 +180,7 @@ walkthrough
 # X
 
 # Y
+yamllint
 
 # Z
 Zapier
