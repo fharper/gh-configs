@@ -5,6 +5,7 @@ export default defineConfig([
     ...neostandard({ semi: true, env: ['node'] }),
     {
         files: defaultFilePatterns.all,
+        languageOptions: { ecmaVersion: 'latest' },
         rules: {
             '@stylistic/indent': ['error', 4],
             '@stylistic/padded-blocks': 'off',
