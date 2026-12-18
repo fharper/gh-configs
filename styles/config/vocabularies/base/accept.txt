@@ -91,6 +91,7 @@ lockfile
 Mailchimp
 markdownlint
 Marriot
+menubar
 Mindee
 mkcert
 mobygratis
