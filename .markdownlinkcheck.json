@@ -74,6 +74,18 @@
 		},
 		{
 		  "pattern": "^\\.\\./\\.\\./issues"
+		},
+		{
+		  "pattern": "^https://join.slack.com"
+		},
+		{
+		  "pattern": "^https://unsplash.com"
+		},
+		{
+		  "pattern": "^https://www.fontsquirrel.com"
+		},
+		{
+		  "pattern": "^https://www.displays2go.com"
 		}
     ],
   "timeout": "30s",
