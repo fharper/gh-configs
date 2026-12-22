@@ -86,6 +86,9 @@
 		},
 		{
 		  "pattern": "^https://www.displays2go.com"
+		},
+		{
+		  "pattern": "^https://www.marriott.com"
 		}
     ],
   "timeout": "30s",
