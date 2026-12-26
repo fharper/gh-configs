@@ -89,6 +89,9 @@
 		},
 		{
 		  "pattern": "^https://www.marriott.com"
+		},
+		{
+		  "pattern": "^https://www.cdnfonts.com"
 		}
     ],
   "timeout": "30s",
