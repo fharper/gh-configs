@@ -99,6 +99,7 @@ Moodle
 Monzo
 mParticle
 multinode
+Mysa
 
 # N
 namespace
@@ -136,6 +137,7 @@ routable
 
 # S
 SDKs
+setpoint
 Shopify
 Shortpixel
 signup
