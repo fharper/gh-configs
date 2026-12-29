@@ -20,6 +20,7 @@ ignorePatterns:
   - pattern: '^https://www.displays2go.com'
   - pattern: '^https://www.marriott.com'
   - pattern: '^https://evablue.com'
+  - pattern: '^https://www.linkedin.com'
 aliveStatusCodes:
   - 200
   - 429
