@@ -2,7 +2,6 @@
 
 Common configurations for some GitHub Actions I'm using in multiple projects:
 
-- [.commitlintrc.js](.commitlintrc.js): legacy configurations for [commitlint](https://github.com/conventional-changelog/commitlint), for repositories not using `.commitlintrc.mjs` yet.
 - [.commitlintrc.mjs](.commitlintrc.mjs): configurations for [commitlint](https://github.com/conventional-changelog/commitlint).
 - [.eslintrc.yml](.eslintrc.yml): legacy configurations for [ESLint](https://github.com/eslint/eslint), for repositories not using `eslint.config.mjs` yet.
 - [.linkspector.yml](.linkspector.yml): configurations for [Linkspector](https://github.com/UmbrellaDocs/linkspector).
